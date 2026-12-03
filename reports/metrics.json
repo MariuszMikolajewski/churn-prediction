@@ -1,0 +1,31 @@
+{
+  "logistic_regression": {
+    "roc_auc": 0.759,
+    "pr_auc": 0.449,
+    "lift_top_decile": 2.79
+  },
+  "gradient_boosting": {
+    "roc_auc": 0.781,
+    "pr_auc": 0.481,
+    "lift_top_decile": 3.0
+  },
+  "decision": {
+    "assumptions": {
+      "offer_cost": 15.0,
+      "save_rate": 0.3,
+      "months_saved": 6
+    },
+    "target_share_of_base": 0.332,
+    "realised_profit_targeted": 57926.0,
+    "realised_profit_target_everyone": 6854.0,
+    "churners_reached_share": 0.66,
+    "test_set_customers": 10000
+  },
+  "top_drivers": [
+    "usage_trend",
+    "contract",
+    "support_tickets_90d",
+    "tenure_months",
+    "payment_failures_6m"
+  ]
+}
